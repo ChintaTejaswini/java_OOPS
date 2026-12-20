@@ -1,5 +1,5 @@
 
-// 1. static method overriding
+// 1. dynamic method overriding
 class Animal {
     void sound() {
         System.out.println("Animal makes a sound.");
@@ -15,7 +15,7 @@ class Cat extends Animal {
 
 public class MethodOverriding {
     public static void main(String[] args) {
-        Animal a = new Cat();
-        a.sound();
+        Animal a = new Cat(); // reference type animal, obj type cat
+        a.sound();    // prints "Cat meows!"
     }
 }
