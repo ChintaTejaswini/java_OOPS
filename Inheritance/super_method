@@ -1,0 +1,26 @@
+import java.util.Scanner;
+
+class Animal {
+    String name;
+    void fly() {
+        System.out.println(name + " fly!");
+    }
+}
+
+class Dog extends Animal {
+    @Override
+    void fly() {
+        super.fly();
+        System.out.println(name + " don't fly!");  // calls super class method
+    }
+}
+
+public class super_method {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Dog d = new Dog();
+        d.name = sc.nextLine();
+        d.fly();
+        sc.close();
+    }
+}
